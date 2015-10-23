@@ -1,4 +1,3 @@
-Welcome to the shopify-docs wiki!
 
 1. Open up your shopify admin interface at 
 
