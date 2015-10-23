@@ -5,11 +5,11 @@
     https://<shopname>.myshopify.com/admin/products
     ```
 
-2. Select product that should contain provenance data and go to edit the description.
+2. Select product that should contain provenance stories and go to edit the description.
 
     ![open product](img/ss1.png)
 
-3. Insert text or word that will refer to the Provenance maker story as separate paragraph (line break before and after). This text is a fallback, if the embedable can not be inserted.
+3. Insert text or word that will refer to the Provenance maker story as separate paragraph (line break before and after). This text is a place holder and will be not be displayed in the product description to the customer.
 
     ![insert text](img/ss2.png)
 
