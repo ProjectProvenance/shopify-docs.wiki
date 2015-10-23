@@ -33,4 +33,4 @@
   })('div.space-under', 'div.product-description');
   ```
 
-3.  Save file, and verify functionality. Make sure you test a product with a [linked story](https://github.com/ProjectProvenance/shopify-docs/wiki/Linking-Product-Stories). 
+3.  Save file, and verify functionality. Make sure you test a product with a [linked story](Linking-Product-Stories). 
