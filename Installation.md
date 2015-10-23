@@ -4,12 +4,12 @@ Welcome to the shopify-docs wiki!
 
 2. select product that should contain provenance data, then
 
-![img/ss1.png]
+![open product](/wiki/img/ss1.png)
 
-![img/ss2.png]
+![insert text](/wiki/img/ss2.png)
 
-![img/ss3.png]
+![configure link](/wiki/img/ss3.png)
 
-![img/ss4.png]
+![insert link](/wiki/img/ss4.png)
 
-![img/ss5.png]
+![verify save](/wiki/img/ss5.png)
