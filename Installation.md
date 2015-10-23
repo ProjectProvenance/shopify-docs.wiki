@@ -1,15 +1,13 @@
 
-1. Open up your shopify admin interface at 
+1. Open up your Shopify Admin interface at:
 
     ```
     https://<shopname>.myshopify.com/admin/themes
     ```
 
-    select "Customize Theme" -> "Theme Options" -> "Edit HTML/CSS"
+    On your installed theme, select "Customize Theme" -> "Theme Options" -> "Edit HTML/CSS".
 
-2. In the Folder "Assets", open **scripts.js.liquid** for editing
-
-3. add following code to the file and save, then reload page.
+2. In the Folder "Assets", open **scripts.js.liquid** for editing and add following code to the file:
 
 ```javascript
   //PROVENANCE
@@ -34,3 +32,5 @@
 
   })('div.space-under', 'div.product-description');
 ```
+
+3.  Save file, and verify functionality. Make sure you test a product with a [linked story](https://github.com/ProjectProvenance/shopify-docs/wiki/Linking-Product-Stories). 
