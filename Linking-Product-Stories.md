@@ -1,6 +1,6 @@
 ## Prerequisites
 
-An administrator needs to complete the [installation instructions](Installation) before product stories become [embedded on product pages]().
+An administrator needs to complete the [installation instructions](Installation) before product stories become [embedded on product pages](/).
 
 ## Linking Steps
 1. Open up your Shopify Admin interface at 
