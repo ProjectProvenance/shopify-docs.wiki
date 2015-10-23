@@ -1,4 +1,4 @@
-
+Make sure you completed the [installation instructions](Installation) before trying to link product stories.
 1. Open up your shopify admin interface at 
 
     ```
