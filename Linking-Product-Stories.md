@@ -33,4 +33,4 @@ An administrator needs to complete the [installation instructions](Installation)
 
     ![verify save](img/ss6.png)
 
-8. Hit "Save" to save the updated description. Open the product page to verify functionality.
+8. Hit "Save" to save the updated description. Open the product page to [verify functionality](.).
