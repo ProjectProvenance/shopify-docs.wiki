@@ -7,7 +7,7 @@
 
     select "Customize Theme" -> "Theme Options" -> "Edit HTML/CSS"
 
-2. In the Folder "Assets", open scripts.js.liquid for editing
+2. In the Folder "Assets", open **scripts.js.liquid** for editing
 
 3. add following code to the file and save, then reload page.
 
@@ -24,11 +24,13 @@
 
     //insert new element
     var newEl = $('<div class="section provenance-StoryCard" data-slug="'+slug+'"></div>');
-    newEl.insertBefore(hookEl);
-
-    var path = '//s3.eu-central-1.amazonaws.com/rpov-shopify';
+    newEl.insertAfter(hookEl);
 
     //load javascript
-    $.getScript(path+'/js/prov.min.js');
+    $.getScript('//drj5wi2x4lz96.cloudfront.net/js/prov.min.js');
+
+    //remove data element
+    $(el.parentNode).remove();
+
   })('div.space-under', 'div.product-description');
 ```
