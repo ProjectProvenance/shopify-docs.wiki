@@ -1,15 +1,33 @@
 Welcome to the shopify-docs wiki!
 
-1. open up your shopify admin interface at https://<shopname>.myshopify.com/admin/products
+1. Open up your shopify admin interface at 
 
-2. select product that should contain provenance data, then
+```
+https://<shopname>.myshopify.com/admin/products
+```
+
+2. Select product that should contain provenance data and go to edit the description.
 
 ![open product](img/ss1.png)
 
+3. Insert text or word that will refer to the Provenance maker story as separate paragraph (line break before and after). This text is a fallback, if the embedable can not be inserted.
+
 ![insert text](img/ss2.png)
+
+4. Mark inserted text and hit the "insert link" icon from the util-bar (6th from right). Set "open this link" to "in a new window" and choose a link title.
 
 ![configure link](img/ss3.png)
 
+5. Go to 'provenance.org' and open the story that should be embedded with the product. Copy the URL from the browser bar.
+
 ![insert link](img/ss4.png)
 
+6. Insert the copied URL into the "Link to" field. Hit "Insert Link".
+
 ![verify save](img/ss5.png)
+
+7. Verify the text looks as desired. The URL from this link will be used to embed the story from Provenance. After the execution is complete, the paragraph will be removed from product description.
+
+![verify save](img/ss6.png)
+
+8. Hit "Save" to save the updated description.
