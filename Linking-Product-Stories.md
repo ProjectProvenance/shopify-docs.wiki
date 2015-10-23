@@ -1,5 +1,9 @@
-Make sure you completed the [installation instructions](Installation) before trying to link product stories.
-1. Open up your shopify admin interface at 
+## Prerequisites
+
+An administrator needs to complete the [installation instructions](Installation) before linked product stories become active.
+
+## Linking Steps
+1. Open up your Shopify Admin interface at 
 
     ```
     https://<shopname>.myshopify.com/admin/products
@@ -29,4 +33,4 @@ Make sure you completed the [installation instructions](Installation) before try
 
     ![verify save](img/ss6.png)
 
-8. Hit "Save" to save the updated description.
+8. Hit "Save" to save the updated description. Open the product page to verify functionality.
