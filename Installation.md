@@ -9,7 +9,7 @@
 
 2. In the Folder "Assets", open **scripts.js.liquid** for editing and add following code to the file:
 
-```javascript
+  ```javascript
   //PROVENANCE
   (function(hookEl, findSlugEl){
 
@@ -31,6 +31,6 @@
     $(el.parentNode).remove();
 
   })('div.space-under', 'div.product-description');
-```
+  ```
 
 3.  Save file, and verify functionality. Make sure you test a product with a [linked story](https://github.com/ProjectProvenance/shopify-docs/wiki/Linking-Product-Stories). 
