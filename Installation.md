@@ -13,7 +13,6 @@
   //PROVENANCE
   (function(hookEl, findSlugEl){
 
-  
     //search dom and check preconditions
     var slugRegEx = /.*\/stories\/([\w-]*)/,
       el = $(findSlugEl).find("[href*='provenance.org']")[0],
@@ -25,11 +24,11 @@
     var newEl = $('<div class="section provenance-StoryCard" data-slug="'+slug+'"></div>');
     newEl.insertAfter(hookEl);
 
+    //load javascript
     var resourceUrl = (window.provenance)?window.provenance.resourceUrl:undefined;
     resourceUrl = (resourceUrl)?resourceUrl:'//drj5wi2x4lz96.cloudfront.net/js/prov.min.js';
-
-    //load javascript
     $.getScript(resourceUrl+'/js/prov.min.js');
+
     //remove data element
     $(el.parentNode).remove();
   })('div.space-under', 'div.product-description');
