@@ -27,9 +27,7 @@
     newEl.insertAfter(hookEl);
 
     //load javascript
-    var resourceUrl = (window.provenance) ? window.provenance.resourceUrl : undefined;
-    resourceUrl = (resourceUrl) ? resourceUrl : '//drj5wi2x4lz96.cloudfront.net/js/prov.min.js';
-    $.getScript(resourceUrl + '/js/prov.min.js');
+    $.getScript('//drj5wi2x4lz96.cloudfront.net/js/prov.min.js');
 
     //remove data element
     $(el.parentNode).remove();
