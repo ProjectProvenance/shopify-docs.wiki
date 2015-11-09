@@ -22,4 +22,4 @@ People explore before they buy. We don't track product IDs, hence we don't know 
 Create a control group (e.g. 10%) that don't see the story. Use control group to compare buying behavior.
 
 Problems:
-- public communication, not all visitors will the announced feature.
+- public communication, not all visitors will see the announced feature.
