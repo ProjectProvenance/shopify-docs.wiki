@@ -17,7 +17,13 @@ People explore before they buy. We don't track product IDs, hence we don't know 
 
 ![Page Behavior](img/ana_behave.png)
 
-## Idea
+## Ideas
+
+### Product specific tracking
+
+Create funnels for every product.
+
+### A/B Test
 
 Create a control group (e.g. 10%) that don't see the story. Use control group to compare buying behavior.
 
